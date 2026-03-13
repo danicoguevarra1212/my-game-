@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danicominigame project 1 test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="game-header">
+        <h1>Danicominigame project 1 test</h1>
+    </header>
+    <div id="game-container">
+        <div class="ui-overlay">
+            <div id="score">SCORE: 0000</div>
+            <div id="lives">LIVES: 3</div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+        <div id="start-menu" class="menu-overlay">
+            <h1>RETRO BREAKOUT</h1>
+            <p>Use LEFT/RIGHT ARROWS or MOUSE</p>
+            <button id="start-btn">START GAME</button>
+        </div>
+        <div id="game-over" class="menu-overlay hidden">
+            <h1 id="status-text">GAME OVER</h1>
+            <p id="final-score">SCORE: 0</p>
+            <button id="restart-btn">PLAY AGAIN</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
